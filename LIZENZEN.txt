@@ -5,6 +5,11 @@ Kleidung, Helm und Ausrüstung sind eigene Arbeit. Lizenztext: models/menschen/L
 
 three.js: MIT-Lizenz, Copyright (c) three.js authors.
 
+Oberflächen der Stufe Ultra (Fels, Bretter, Rinde, Fichtenzweige): Poly Haven, CC0 (gemeinfrei),
+rock_face_03, weathered_planks, pine_bark und fir_tree_01, verkleinert und umgefärbt. https://polyhaven.com/license
+
+Schriftzüge, Aufkleber und Muster der Werkstatt sind eigene Arbeit.
+
 Gelände, Schnee, Bäume, Ski, Steuerung, Ton und Physik sind eigene Arbeit.
 
 Lizenztext von three.js (englisches Original):
