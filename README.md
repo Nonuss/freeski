@@ -1,7 +1,5 @@
-# Freeski
+# Freesteez
 
-Freeski im Browser: sechs Sprünge, Butter, Grabs und Tiefschnee. Am besten mit Controller.
+Das Spiel ist umgezogen: https://freesteez.scirostudios.com
 
-Spielen: https://nonuss.github.io/freeski/
-
-Hier liegt nur das gebaute Spiel. Verwendete fremde Bestandteile stehen in LIZENZEN.txt.
+Diese Seite leitet nur noch weiter und nimmt dabei gespeicherte Rekorde und eigene Ski mit.

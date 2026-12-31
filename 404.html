@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="origin">
+<link rel="canonical" href="https://freesteez.scirostudios.com/">
+<title>Freesteez ist umgezogen</title>
+<style>html,body{margin:0;height:100%;background:#e9f0f8;color:#10233a;font:600 18px/1.5 "Avenir Next","Segoe UI",system-ui,sans-serif}body{display:grid;place-items:center;text-align:center;padding:16px;box-sizing:border-box}a{color:inherit}</style>
+</head>
+<body>
+<p>Das Spiel ist umgezogen.<br><a href="https://freesteez.scirostudios.com/">Weiter zu Freesteez</a></p>
+<script>
+// Das Spiel lief bis zum Jahreswechsel 2026/27 hier unter nonuss.github.io/freeski. Diese Seite kann darum den alten Spielstand lesen
+// und gibt ihn im Adress-Anhang an die neue Adresse weiter. Nichts geht an einen Server, hier wird nichts gelöscht.
+(function () {
+  var d = {}, n = 0;
+  try { for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (k.indexOf('freeski26.') === 0) { d[k] = localStorage.getItem(k); n++; } } } catch (e) { /* Speicher gesperrt */ }
+  location.replace('https://freesteez.scirostudios.com/' + location.search + (n ? '#umzug=' + btoa(unescape(encodeURIComponent(JSON.stringify(d)))) : ''));
+})();
+</script>
+</body>
+</html>
